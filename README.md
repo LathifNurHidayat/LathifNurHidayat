@@ -78,6 +78,10 @@ const lah? = {
 
 ---
 
+<img src="https://akmalazahwa.my.id/api/github-stats/card?type=full&theme=dark&includeForks=1&includeExternal=1&key=EfwHmEnqd-FKS0R1i62U-6i20XofkOG3" width="100%"/>
+
+---
+
 ## 📈 &nbsp; Contribution Graph
 
 <div align="center">
